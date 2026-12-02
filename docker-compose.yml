@@ -1,0 +1,21 @@
+# ==============================================================================
+# docker-compose.yml — Isolated Benchmark Runner for `nim_harnes`
+# ==============================================================================
+# Usage:
+#   docker compose run --rm nim-harnes-bench
+#   docker compose run --rm nim-harnes-bench selftest
+#   docker compose run --rm nim-harnes-bench ask "Compute the 50th prime in python"
+# ==============================================================================
+
+services:
+  nim-harnes-bench:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: nim-harnes:mvp
+    shm_size: "512mb"
+    security_opt:
+      - no-new-privileges:true
+    volumes:
+      - ./uat:/app/uat
+    command: ["benchmark", "--output-dir:/app/uat"]

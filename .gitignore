@@ -1,0 +1,17 @@
+# Session scratch & transient artifacts (Rule AG_01)
+.artifacts/
+
+# Compiled Nim binaries & compiler caches (Rule DEV_03)
+nim_harnes
+nim_harnes.exe
+bin/
+dist/
+build/
+nimcache/
+tests/test_harness
+tests/test_harness.exe
+
+# Bundled standalone interpreters & browser binaries provisioned by NimScript
+.runtimes/
+src/nim.cfg
+tests/nim.cfg

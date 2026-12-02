@@ -1,0 +1,11 @@
+{
+  "name": "code-audit-and-quality-kit",
+  "displayName": "Code Audit, Quality & Meta-Skills Kit",
+  "version": "1.0.0",
+  "description": "Static codebase sweeping, interactive HTML audit reports, pre-commit validation gates, root-cause bug documentation, skill-builder, skill-miner, and adversarial auditing.",
+  "suggestedPrompts": [
+    "Sweep the codebase and generate an interactive HTML audit report",
+    "Run pre-commit checks and standards linters across the repository",
+    "Mine a reusable progressive-disclosure skill from this conversation log"
+  ]
+}

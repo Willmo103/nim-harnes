@@ -1,0 +1,6 @@
+{
+  "inherit": true,
+  "paths": [
+    ".agents/plugins"
+  ]
+}

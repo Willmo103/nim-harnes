@@ -1,0 +1,11 @@
+{
+  "name": "uat-and-feedback-kit",
+  "displayName": "UAT & Interactive HTML Feedback Kit",
+  "version": "1.0.0",
+  "description": "Interactive Solarized/Retro-Dark HTML feedback forms, JSON issue parsers, git-tracked uat/ report generators, and the uat-coordinator specialist agent.",
+  "suggestedPrompts": [
+    "Generate an interactive HTML UAT feedback form for the current feature",
+    "Parse the exported UAT feedback JSON into actionable bug tasks",
+    "Run the test suite and generate a VCS-tracked UAT report in uat/reports/"
+  ]
+}

@@ -1,0 +1,13 @@
+# Exclude host binaries, host .runtimes, git metadata, and scratch artifacts
+# so Docker builds a clean Linux bundle from source via provision_runtimes.nims!
+.git
+.artifacts
+.runtimes
+bin
+dist
+build
+nimcache
+src/nim.cfg
+tests/nim.cfg
+*.exe
+uat

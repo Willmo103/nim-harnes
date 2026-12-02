@@ -1,0 +1,36 @@
+{
+  "$schema": "https://dot-agents.io/schemas/project-config.v1.json",
+  "profile": "minimal",
+  "plugins": [
+    "code-audit-and-quality-kit",
+    "uat-and-feedback-kit"
+  ],
+  "rules": [
+    "AG_01-artifact-isolation.md",
+    "DEV_01-core-engineering.md",
+    "DEV_02-self-documentation.md",
+    "DEV_03-git-and-pr-workflow.md"
+  ],
+  "skills": [
+    "code-review-issue-generator",
+    "collect-uat-feedback-and-create-issues",
+    "collect-user-inputs",
+    "document-code-issue-and-fix",
+    "generate-uat-testing-artifact",
+    "pre-commit-checks",
+    "skill-builder",
+    "skill-miner"
+  ],
+  "agents": [
+    "adversarial-auditor",
+    "code-quality-auditor",
+    "uat-coordinator"
+  ],
+  "prompts": [
+    "setup-new-agent-workspace.md"
+  ],
+  "scaffold_rfc_structure": false,
+  "dev_dependency": false,
+  "merge_mode": "squish",
+  "updated_at": "2026-12-02T03:34:25.961780+00:00"
+}
